@@ -129,6 +129,10 @@ end architecture;
    end loop;
    ```
 
+### DUT instanciranje 
+
+Da bi se komponente definisane u dizajnu uspješno instancirale, potrebno je koristiti ...
+
 ### Kako funkcioniše izvršavanje testova
 
 VUnit pokreće testbench više puta—jednom za svaki test case. Na primjer, ako imate tri `run()` komande, testbench će se izvršiti tri puta:
