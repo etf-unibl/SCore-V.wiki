@@ -131,7 +131,23 @@ end architecture;
 
 ### DUT instanciranje 
 
-Da bi se komponente definisane u dizajnu uspješno instancirale, potrebno je koristiti ...
+Da bi se komponente definisane u dizajnu uspješno instancirale, potrebno je koristiti definisanu `design_lib` biblioteku umjesto `work` biblioteke. Kroz ovu biblioteku pristupa se RTL dizajnu u `/hardware/design`. 
+
+Instanciranju komponente sada treba pristupiti na sljedeći način:
+1. Deklarisati pomenutu biblioteku u okviru testa 
+```vhdl
+library design_lib;
+```
+2. Instancirati komponentu na odgovarajući način u okviru arhitekture testa
+```vhdl
+uut_entity_name : entity design_lib.entity_name
+    port map (
+      a_i  => a_i,
+      b_i  => b_i,
+      c_o  => c_out
+    );
+```
+pri čemu treba voditi računa da portovi moraju odgovarati onima definisanim u dizajnu i definisanim signalima u okviru arhitekture testa, redom.
 
 ### Kako funkcioniše izvršavanje testova
 
