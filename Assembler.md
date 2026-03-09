@@ -12,11 +12,13 @@ Program se potom pokreće komandom:
 ```
 /putanja/do/software/obj/assembler /putanja/do/fajla_sa_instrukcijama
 ```
-Asembler će tada generisati dva fajla: `program.txt`, koji sadrži RISC-V instrukcije u bitskom zapisu, i `expected.txt` fajl koji sadrži unose sa ocekivanim rezultatima, u formatu koji je definisan na sledeći način:
+Asembler će tada generisati dva fajla: `instruction_memory.txt`, koji sadrži RISC-V instrukcije u bitskom zapisu, i `expected.txt` fajl koji sadrži unose sa ocekivanim rezultatima, u formatu koji je definisan na sledeći način:
 ```
 pc, opcode, function3, function7, rd, rs1, rs2, alu_out, wb_out, wb
 ```
 gdje je `wb_out` očekivana upisana/pročitana vrijednost kod load/store instrukcija.
+
+Generisani fajlovi se nalaze u `/hardware/init_files/`.
 
 ## Pisanje asemblerskog koda
 Očekivani format asemblera je onaj klasični kod asemblerskih instrukcija RISC-V arhitekture.
