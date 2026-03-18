@@ -5,7 +5,7 @@
 - Testovi se moraju pokretati u linux okruzenju
 - Potrebno je instalirati NVC kompajler
 
-## 1. Automatizovano pokretanje svih conformance testova
+## Automatizovano pokretanje svih conformance testova
 
 1. Klonirati repozitorijum SCore-V
 2. Pozicionirati se na **SCore-V/scripts**
