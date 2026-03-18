@@ -3,7 +3,7 @@
 ### Preduslovi
 
 - Testovi se moraju pokretati u linux okruzenju
-- Potrebno je instalirati NVC kompajler i to je moguce uraditi komandom **sudo apt nvc**
+- Potrebno je instalirati NVC kompajler
 
 ## 1. Automatizovano pokretanje svih conformance testova
 
