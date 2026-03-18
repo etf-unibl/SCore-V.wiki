@@ -7,23 +7,23 @@
 
 ### Uputstvo za instalaciju NVC VHDL simulatora na Ubuntu 22.04
 
-1. Azuriranje sistema
+1. Azuriranje sistema:
      sudo apt update && sudo apt upgrade -y
-2. Instalacija zavisnosti
+2. Instalacija zavisnosti:
      sudo apt install build-essential automake autoconf \ libffi-dev pkg-config zlib1g-dev flex llvm-dev libzstd-dev -y
-3. Kloniranje repozitorija (pozicionirati se u zeljeni direktorijum)
+3. Kloniranje repozitorija (pozicionirati se u zeljeni direktorijum):
      git clone https://github.com/nickg/nvc.git
-4. Pozicinoirati se u glavni direktorijum kloniranog repozitorijuma
+4. Pozicinoirati se u glavni direktorijum kloniranog repozitorijuma:
      cd nvc
-5. Generisanje build fajlova
+5. Generisanje build fajlova:
      ./autogen.sh
-6. Konfiguracija i kompajliranje
+6. Konfiguracija i kompajliranje:
      mkdir build && cd build
      ../configure
      make -j$(nproc)
-7. Instalacija
+7. Instalacija:
      sudo make install
-8. Provjera instalacije
+8. Provjera instalacije:
      nvc --version
 
 
