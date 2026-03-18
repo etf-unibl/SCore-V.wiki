@@ -8,30 +8,57 @@
 ### Uputstvo za instalaciju NVC VHDL simulatora na Ubuntu 22.04
 
 1. Azuriranje sistema:
-     sudo apt update && sudo apt upgrade -y
+```bash
+sudo apt update && sudo apt upgrade -y
+```
+
 2. Instalacija zavisnosti:
-     sudo apt install build-essential automake autoconf \ libffi-dev pkg-config zlib1g-dev flex llvm-dev libzstd-dev -y
+```bash
+sudo apt install build-essential automake autoconf \
+  libffi-dev pkg-config zlib1g-dev flex llvm-dev libzstd-dev -y
+```
+
 3. Kloniranje repozitorija (pozicionirati se u zeljeni direktorijum):
-     git clone https://github.com/nickg/nvc.git
-4. Pozicinoirati se u glavni direktorijum kloniranog repozitorijuma:
-     cd nvc
+```bash
+git clone https://github.com/nickg/nvc.git
+```
+
+4. Pozicionirati se u glavni direktorijum kloniranog repozitorijuma:
+```bash
+cd nvc
+```
+
 5. Generisanje build fajlova:
-     ./autogen.sh
+```bash
+./autogen.sh
+```
+
 6. Konfiguracija i kompajliranje:
-     mkdir build && cd build
-     ../configure
-     make -j$(nproc)
+```bash
+mkdir build && cd build
+../configure
+make -j$(nproc)
+```
+
 7. Instalacija:
-     sudo make install
+```bash
+sudo make install
+```
+
 8. Provjera instalacije:
-     nvc --version
+```bash
+nvc --version
+```
 
 
 ## Automatizovano pokretanje svih conformance testova
 
 1. Klonirati repozitorijum SCore-V
 2. Pozicionirati se na **SCore-V/scripts**
-3. Izvrsiti komandu: **python3 run_all_tests.py <conformance_root_dir>**
+3. Izvrsiti komandu: 
+```bash 
+python3 run_all_tests.py <conformance_root_dir>
+```
 
    conformance_root_dir - Putanja do glavnog direktorijuma koji sadrzi testne podfoldere
  
