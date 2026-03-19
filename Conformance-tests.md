@@ -71,5 +71,7 @@ python3 run_all_tests.py <conformance_root_dir>
 
  - Conformance testovi se pokrecu pomocu skripte **run_all_tests.py**
  - Skripta prolazi kroz sve podfoldere glavnog direktorijuma
- - U svakom podfolderu detektuje potrebne inicijalne fajlove i automatski pokrece skriptu run_nvc.py za svaki pojedinacni testni slucaj
+ - U svakom podfolderu detektuje potrebne inicijalne fajlove i automatski pokrece skriptu _run_nvc.py_ za svaki pojedinacni testni slucaj
+ - Unutar _run_nvc.py_ skripte se izvrsava _score_v_signature_tb.vhd_ sa podacima o memoriji koji se nalaze unutar odgovarajuceg podfoldera
+ - Rezultat izvrsavanja se smjesta u odgovarajuci podfolder kao _.signature_ fajl
 
